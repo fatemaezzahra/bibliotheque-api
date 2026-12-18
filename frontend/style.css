@@ -1,0 +1,107 @@
+/* Style général */
+body {
+    background-color: #FAF4ED;
+    font-family: Georgia, serif;
+    color: #2C1810;
+}
+
+/* Titre principal */
+h1 {
+    color: #3D0C02;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Cartes */
+.card {
+    border: 1px solid #E5D3BF;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(61, 12, 2, 0.08);
+    overflow: hidden;
+}
+
+/* En-têtes des cartes */
+.card-header {
+    background-color: #3D0C02;
+    color: #FAF4ED;
+    border-bottom: none;
+    padding: 16px;
+}
+
+.card-header h5 {
+    margin: 0;
+    color: #FAF4ED;
+    font-weight: bold;
+}
+
+/* Champs du formulaire */
+.form-control {
+    border: 1px solid #D9C2AA;
+    border-radius: 7px;
+    background-color: #FFFCF8;
+}
+
+.form-control:focus {
+    border-color: #B84A00;
+    box-shadow: 0 0 0 0.2rem rgba(184, 74, 0, 0.15);
+}
+
+/* Boutons */
+.btn-primary {
+    background-color: #7B2D16;
+    border-color: #7B2D16;
+}
+
+.btn-primary:hover {
+    background-color: #5C1F0E;
+    border-color: #5C1F0E;
+}
+
+.btn-warning {
+    background-color: #D69B55;
+    border-color: #D69B55;
+    color: #2C1810;
+}
+
+.btn-danger {
+    background-color: #A33A2B;
+    border-color: #A33A2B;
+}
+
+.btn-secondary {
+    background-color: #75645A;
+    border-color: #75645A;
+}
+
+.btn {
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+}
+
+/* Tableau */
+.table {
+    vertical-align: middle;
+    text-align: center;
+    background-color: #FFFCF8;
+}
+
+.table thead th {
+    background-color: #3D0C02;
+    color: #FAF4ED;
+    border-color: #654033;
+    white-space: nowrap;
+}
+
+.table tbody tr:hover {
+    background-color: #F3E5D5;
+}
+
+/* Espacement des boutons d'action */
+.action-btn {
+    margin: 2px;
+}
+
+/* Messages */
+#message {
+    margin-bottom: 15px;
+}
